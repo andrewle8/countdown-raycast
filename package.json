@@ -1,0 +1,39 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "countdown",
+  "title": "Countdown",
+  "description": "Simple countdown showing days until a target date",
+  "icon": "command-icon.png",
+  "author": "andrewle",
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "menu-bar",
+      "title": "Countdown Menu Bar",
+      "description": "Shows days remaining in the menu bar",
+      "mode": "menu-bar"
+    },
+    {
+      "name": "set-countdown",
+      "title": "Set Countdown",
+      "description": "Set the target date and label for the countdown",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.93.3",
+    "@raycast/utils": "^1.19.1"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "22.13.14",
+    "@types/react": "19.0.12",
+    "eslint": "^8.57.1",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "lint": "ray lint"
+  }
+}
